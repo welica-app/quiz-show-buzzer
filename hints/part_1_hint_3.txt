@@ -1,0 +1,1 @@
+Four ways are tried: nobody, red, green and blue. In the other four, more than one button is down in the same tick. Read rule 2 again with that in mind. Who is "the first player" then? This is what you ask Amina.

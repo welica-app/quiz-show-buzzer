@@ -1,0 +1,1 @@
+Write in words what must happen in an open round: "If two or more are pressed, then white. Else if red, then red." And so on. Then look at the line above that decides if the round is open. Does it know every lamp? For the message, ask what is in the real desk but not in the simulator.

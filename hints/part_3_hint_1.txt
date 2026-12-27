@@ -1,0 +1,1 @@
+Look at the three lines in the block that switch on a colour. Each one asks about one button only. What should the block ask first?

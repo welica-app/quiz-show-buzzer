@@ -1,0 +1,1 @@
+Two buttons together are (press_red && press_green), and there are three such pairs. Join them with || and switch on white. Put else before each of the three old lines. Then add !white to the line that decides if the round is open. If you still get an error, compare each bracket and each ; with the example.

@@ -1,0 +1,1 @@
+For red and green, the round begins with tick(0, 1,1,0, 0,0,0,1). If red lets go first, the next line is tick(0, 0,1,0, 0,0,0,1). Then nobody presses, then reset is 1 and all lamps are off. The other rounds follow the same pattern.

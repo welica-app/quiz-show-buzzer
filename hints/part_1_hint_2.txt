@@ -1,0 +1,1 @@
+Go line by line. First look at the lamps in the line above. If one of them is on, or if reset is 1, skip the line. If not, write down which buttons are pressed.

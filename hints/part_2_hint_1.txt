@@ -1,0 +1,1 @@
+The first number in a line is reset, then come three buttons, then four lamps. The last lamp is white. Your lines go under "Your new lines go here".
